@@ -1,21 +1,12 @@
-# Цель по умолчанию (сборка) 
+# Цель по умолчанию (сборка)
+all:
+	gcc main.c -o my_app
 
-All: 
+# Цель для запуска теста
+test: all
+	./my_app
 
-Gcc main.c -o my_app 
+# Очистка мусора
+clean:
+	rm -f my_app
 
- 
-
-# Цель для запуска теста 
-
-Test: all 
-
-./my_app 
-
- 
-
-# Очистка мусора 
-
-Clean: 
-
-Rm -f my_app 
